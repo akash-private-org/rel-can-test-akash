@@ -1,6 +1,6 @@
 FROM docker:latest
 MAINTAINER Albert van t Hart <avthart@gmail.com>
-
+//pr2
 ENV CONSUL_TEMPLATE_VERSION 0.19.5
 ENV DOCKER_HOST unix:///tmp/docker.sock
 
